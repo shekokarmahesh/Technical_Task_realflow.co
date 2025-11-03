@@ -47,7 +47,7 @@ https://your-domain.com/webhook/vapi
 
 ### Phone Number Configuration
 
-- **Phone Number ID:** `[YOUR_PHONE_NUMBER_ID]`
+- **Phone Number ID:** `+1 (445) 455 9218`
 - **Type:** Inbound/Web Call capable
 
 ### AI Model & Voice
