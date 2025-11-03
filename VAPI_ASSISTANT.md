@@ -5,6 +5,7 @@ This document contains the Vapi assistant configuration and setup details requir
 ## Assistant Details
 
 **Assistant ID:** `67d351ac-bbc4-4864-aed7-5475096bb3c8`
+**Phone Number ID:** `+1 (445) 455 9218`
 
 **Demo Link:** [Try the Assistant](https://vapi.ai?demo=true&shareKey=ae2a223d-4233-4ee0-8530-798225e199d1&assistantId=67d351ac-bbc4-4864-aed7-5475096bb3c8)
 
@@ -52,8 +53,8 @@ https://your-domain.com/webhook/vapi
 
 ### AI Model & Voice
 
-- **Model:** [Your configured model, e.g., OpenAI GPT-4, Claude, etc.]
-- **Voice:** [Your configured voice]
+- **Model:** [GPT-4o]
+- **Voice:** [Cartesia Sonic 3 (Ariana)]
 
 ### System Prompt / Instructions
 
